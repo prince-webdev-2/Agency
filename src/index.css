@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@layer utilities { 
+  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-primary: #5044E5;
+}
+* {
+  font-family: "Manrope", sans-serif;
+  cursor: none;
+}
+html{
+  scroll-behavior: smooth;
+}
+
+.slideIn {
+  animation: slideIn 1s forwards;
+}
+
+@keyframes slideIn {
+  0% {
+    right: -300px;
+  }
+  100% {
+    right: 0;
+  }
+}
+.slideOut {
+  animation: slideOut 1s forwards;
+}
+
+@keyframes slideOut {
+  0% {
+    right: 0;
+  }
+  100% {
+    right: -300px;
+  }
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+@keyframes sliderScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.slider {
+  animation: sliderScroll 5s linear infinite;
+}
+
